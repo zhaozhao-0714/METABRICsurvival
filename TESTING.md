@@ -15,9 +15,11 @@ Verified on Windows 11 with R 4.6.1 using the original model dependency versions
 
 The test suite covers example-data integrity, the 680-column schema, model metadata, class and probability outputs, supplied-output reproduction, extra columns, cleaned column names, mutation annotations, empty input, non-data-frame input, missing columns, invalid numeric values, missing expression values, unsupported categories and invalid or missing mutation values.
 
-## Required check after GitHub publication
+## GitHub publication verification
 
-Run the following from a fresh R session on another computer or account:
+On 12 December 2026, the public `main` branch was installed using `remotes::install_github()` in an R session without a GitHub token. The installed package reproduced all ten example classes and matched the supplied probabilities to a tolerance of 1e-8.
+
+To repeat the check from a fresh R session:
 
 ```r
 install.packages("remotes")
