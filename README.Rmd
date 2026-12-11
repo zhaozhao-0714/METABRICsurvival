@@ -247,8 +247,10 @@ Model metadata, including calibration metrics, SHAP validation and feature-group
 - SHAP associations explain model output but do not demonstrate causal mechanisms.
 - The intended use is education and research only.
 
-## Author and licence
+## Authors and licence
 
-Zhaoquan Zhang — zhaoquan.zhang24@student.xjtlu.edu.cn
+- **Lingqin Meng** — Role 1: model development — lingqin.meng24@student.xjtlu.edu.cn
+- **Yanxi Ma** — Role 2: Shiny application — yanxi.ma24@student.xjtlu.edu.cn
+- **Zhaoquan Zhang** — Role 3: R package and GitHub maintenance — zhaoquan.zhang24@student.xjtlu.edu.cn
 
-MIT © 2026 Zhaoquan Zhang
+MIT © 2026 Lingqin Meng, Yanxi Ma and Zhaoquan Zhang

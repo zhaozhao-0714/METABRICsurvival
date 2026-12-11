@@ -3,9 +3,13 @@ Type: Package
 Title: Reproducible Five-Year Survival Prediction for METABRIC Breast Cancer Patients
 Version: 1.0.0
 Authors@R:
-    person("Zhaoquan", "Zhang", email = "zhaoquan.zhang24@student.xjtlu.edu.cn",
-           role = c("aut", "cre"))
-Author: Zhaoquan Zhang [aut, cre]
+    c(person("Lingqin", "Meng", email = "lingqin.meng24@student.xjtlu.edu.cn",
+             role = c("aut", "cph")),
+      person("Yanxi", "Ma", email = "yanxi.ma24@student.xjtlu.edu.cn",
+             role = c("aut", "cph")),
+      person("Zhaoquan", "Zhang", email = "zhaoquan.zhang24@student.xjtlu.edu.cn",
+             role = c("aut", "cre", "cph")))
+Author: Lingqin Meng [aut, cph], Yanxi Ma [aut, cph], Zhaoquan Zhang [aut, cre, cph]
 Maintainer: Zhaoquan Zhang <zhaoquan.zhang24@student.xjtlu.edu.cn>
 Description: Provides a reproducible interface to the XGBoost model developed
     for the BIO215 capstone project. The package predicts five-year all-cause
