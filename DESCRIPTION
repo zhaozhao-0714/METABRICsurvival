@@ -1,0 +1,39 @@
+Package: METABRICsurvival
+Type: Package
+Title: Reproducible Five-Year Survival Prediction for METABRIC Breast Cancer Patients
+Version: 1.0.0
+Authors@R:
+    person("Zhaoquan", "Zhang", email = "zhaoquan.zhang24@student.xjtlu.edu.cn",
+           role = c("aut", "cre"))
+Author: Zhaoquan Zhang [aut, cre]
+Maintainer: Zhaoquan Zhang <zhaoquan.zhang24@student.xjtlu.edu.cn>
+Description: Provides a reproducible interface to the XGBoost model developed
+    for the BIO215 capstone project. The package predicts five-year all-cause
+    survival classes from METABRIC clinical, gene expression and mutation
+    features. It reproduces the deployed Shiny application's preprocessing,
+    feature engineering and classification threshold, bundles the fitted
+    workflow and model metadata, and includes example data, a complete input
+    schema and independent test-set performance summaries. The software is
+    intended for education and research, not clinical decision-making.
+License: MIT + file LICENSE
+URL: https://github.com/zhaozhao-0714/METABRICsurvival,
+    https://yanxi215.shinyapps.io/BIO215_shiny/
+BugReports: https://github.com/zhaozhao-0714/METABRICsurvival/issues
+Depends: R (>= 4.1.0)
+Imports:
+    janitor (>= 2.2.1),
+    workflows (>= 1.3.0),
+    parsnip (>= 1.7.0),
+    recipes (>= 1.4.0),
+    xgboost (>= 3.2.0),
+    stats,
+    utils
+Suggests:
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown,
+    remotes
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1

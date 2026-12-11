@@ -1,0 +1,254 @@
+---
+output: github_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+# METABRICsurvival
+
+[![R-CMD-check](https://github.com/zhaozhao-0714/METABRICsurvival/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/zhaozhao-0714/METABRICsurvival/actions/workflows/R-CMD-check.yaml)
+
+**Reproducible five-year all-cause survival prediction using the METABRIC breast cancer dataset.**
+
+`METABRICsurvival` provides an installable R interface to the XGBoost classifier used in the [BIO215 Shiny application](https://yanxi215.shinyapps.io/BIO215_shiny/). The package bundles the trained workflow, preprocessing rules, feature-engineering steps, classification threshold, example patient records and model evaluation results. Its main output is the classified outcome `Death` or `Survived`, rather than probabilities alone.
+
+The model uses the [Breast Cancer Gene Expression Profiles (METABRIC)](https://www.kaggle.com/datasets/raghadalharbi/breast-cancer-gene-expression-profiles-metabric) dataset. It is intended for education and research only and must not be used for clinical diagnosis or treatment decisions.
+
+## Installation
+
+Install the released package directly from its public GitHub repository:
+
+```{r installation, eval=FALSE}
+install.packages("remotes")
+remotes::install_github("zhaozhao-0714/METABRICsurvival")
+```
+
+Then load the package:
+
+```{r load-package}
+library(METABRICsurvival)
+```
+
+## Quick start
+
+The package includes ten example patient records with all required input columns. The main prediction function returns one class per patient:
+
+```{r class-predictions}
+example_data <- metabric_example_input()
+predict_survival(example_data)
+```
+
+Use `predict_survival_details()` when both probabilities and classified outcomes are needed:
+
+```{r detailed-predictions}
+detailed_predictions <- predict_survival_details(example_data)
+data.frame(
+  Patient = seq_len(nrow(example_data)),
+  detailed_predictions,
+  check.names = FALSE
+)
+```
+
+For new patient data, read a CSV file and pass the resulting data frame directly to the function:
+
+```{r new-data, eval=FALSE}
+new_patients <- read.csv(
+  "new_patients.csv",
+  check.names = FALSE,
+  na.strings = c("", "NA")
+)
+new_predictions <- predict_survival_details(new_patients)
+write.csv(new_predictions, "predictions.csv", row.names = FALSE)
+```
+
+## Input requirements
+
+The model requires 680 raw input columns per patient. Extra columns are ignored, and input names are cleaned with `janitor::make_clean_names()` before matching. Gene expression and mutation fields must be complete. Missing values permitted in clinical fields are processed by the fitted workflow.
+
+| Feature group | Number of columns | Input convention |
+|---|---:|---|
+| Numerical clinical | 5 | Numeric values |
+| Categorical clinical or molecular | 13 | Supported categorical levels |
+| Gene expression | 489 | Complete numeric expression profiles |
+| Gene mutation | 173 | `0`, `1`, or variant annotations containing a letter and residue position |
+
+The complete machine-readable schema is available through:
+
+```{r input-schema}
+schema <- metabric_input_schema()
+head(schema)
+```
+
+Eight engineered predictors are generated internally: tumour-node interaction, triple-negative status, hormone-receptor positivity, cell-cycle expression score, DNA-repair expression score, recorded mutation burden, DNA-repair mutation burden and PI3K-pathway mutation burden.
+
+## Model and classification rule
+
+```{r model-settings}
+metadata <- metabric_model_metadata()
+settings <- data.frame(
+  Setting = c(
+    "Algorithm", "Prediction target", "Training patients", "Raw inputs",
+    "Engineered features", "Encoded predictors", "Classification threshold",
+    "Threshold selection", "Random seed"
+  ),
+  Value = c(
+    metadata$Algorithm,
+    metadata$Prediction_target,
+    metadata$Training_samples,
+    metadata$Raw_input_count,
+    metadata$Engineered_feature_count,
+    metadata$Encoded_predictor_count,
+    metadata$Classification_threshold,
+    metadata$Threshold_selection_method,
+    metadata$Random_seed
+  )
+)
+knitr::kable(settings, row.names = FALSE)
+```
+
+A patient is classified as `Death` when the predicted death probability is greater than or equal to **0.222**, and as `Survived` otherwise. This threshold was selected using the maximum Youden J statistic in cross-validation. The test set contains 370 patients and has a death prevalence of 22.4%.
+
+## Model performance
+
+### Cross-validation and independent test results
+
+Cross-validation results are pooled out-of-fold predictions from 1,474 training patients. Independent test results are from the held-out set of 370 patients; they are not training-set resubstitution estimates.
+
+```{r performance-table}
+cv <- metadata$CV_performance
+cv_threshold <- metadata$CV_threshold_performance
+test <- metadata$Independent_test_performance
+metric_names <- c(
+  "AUROC", "AUPRC", "Brier_score", "Accuracy", "Balanced_accuracy",
+  "Sensitivity", "Specificity", "Precision", "NPV", "F1"
+)
+performance <- data.frame(
+  Metric = metric_names,
+  Cross_validation = c(
+    cv$AUROC, cv$AUPRC, cv$Brier_score, cv_threshold$Accuracy,
+    cv_threshold$Balanced_accuracy, cv_threshold$Sensitivity,
+    cv_threshold$Specificity, cv_threshold$Precision, cv_threshold$NPV,
+    cv_threshold$F1
+  ),
+  Independent_test = as.numeric(test[1, metric_names])
+)
+knitr::kable(performance, digits = 3, row.names = FALSE)
+```
+
+### Independent test confidence intervals
+
+Confidence intervals were calculated from 2,000 valid bootstrap iterations.
+
+```{r confidence-intervals}
+ci <- metadata$Independent_test_CI
+selected_ci <- ci[ci$Metric %in% metric_names, c("Metric", "Estimate_with_CI")]
+knitr::kable(selected_ci, col.names = c("Metric", "Estimate (95% CI)"), row.names = FALSE)
+```
+
+```{r performance-figure, include=FALSE}
+dir.create(file.path("man", "figures"), recursive = TRUE, showWarnings = FALSE)
+plot_metrics <- c(
+  "AUROC", "AUPRC", "Accuracy", "Balanced_accuracy", "Sensitivity",
+  "Specificity", "Precision", "NPV", "F1", "MCC"
+)
+plot_data <- ci[match(plot_metrics, ci$Metric), ]
+y <- seq_len(nrow(plot_data))
+png(
+  file.path("man", "figures", "independent_test_performance.png"),
+  width = 1400, height = 1000, res = 150
+)
+par(mar = c(5, 11, 4, 2) + 0.1)
+plot(
+  plot_data$Estimate, y,
+  xlim = c(0, 1), ylim = c(length(y) + 0.5, 0.5),
+  pch = 19, col = "#1764AA", xlab = "Estimate with 95% bootstrap CI",
+  ylab = "", yaxt = "n", main = "Independent test-set performance"
+)
+axis(2, at = y, labels = gsub("_", " ", plot_data$Metric), las = 1)
+arrows(
+  plot_data$CI_lower, y, plot_data$CI_upper, y,
+  angle = 90, code = 3, length = 0.04, col = "#1764AA", lwd = 1.5
+)
+abline(v = 0.5, lty = 2, col = "grey60")
+grid(nx = NULL, ny = NA, col = "grey90", lty = 1)
+points(plot_data$Estimate, y, pch = 19, col = "#1764AA")
+dev.off()
+```
+
+![Independent test-set estimates with 95% bootstrap confidence intervals](man/figures/independent_test_performance.png)
+
+### Confusion matrix at the selected threshold
+
+```{r confusion-matrix}
+confusion <- data.frame(
+  Actual = c("Death", "Survived"),
+  Predicted_Death = c(test$TP, test$FP),
+  Predicted_Survived = c(test$FN, test$TN)
+)
+knitr::kable(confusion, row.names = FALSE)
+```
+
+The independent test sensitivity is 0.590 and specificity is 0.732. The threshold therefore favours identification of deaths over specificity, but 41.0% of observed deaths remain false negatives. This limitation must be considered when interpreting the classifier.
+
+## Model interpretation
+
+Exact TreeSHAP was computed on the death log-odds scale. The most influential predictors include the Nottingham prognostic index, tumour-node interaction, FLT3 expression, age at diagnosis and cell-cycle expression score.
+
+```{r shap-table}
+top_shap <- metadata$Top_SHAP_features[1:10, c(
+  "Rank", "Feature_label", "Category", "Mean_absolute_SHAP",
+  "Relative_importance"
+)]
+knitr::kable(top_shap, digits = 4, row.names = FALSE)
+```
+
+```{r shap-figure, include=FALSE}
+top15 <- metadata$Top_SHAP_features[15:1, ]
+png(
+  file.path("man", "figures", "top_shap_features.png"),
+  width = 1500, height = 1100, res = 150
+)
+par(mar = c(5, 17, 4, 2) + 0.1)
+barplot(
+  top15$Mean_absolute_SHAP,
+  names.arg = top15$Feature_label,
+  horiz = TRUE, las = 1, col = "#5B8E7D", border = NA,
+  xlab = "Mean absolute SHAP value (death log-odds scale)",
+  main = "Top 15 predictors by mean absolute SHAP value",
+  xlim = c(0, max(metadata$Top_SHAP_features$Mean_absolute_SHAP) * 1.08)
+)
+dev.off()
+```
+
+![Top 15 predictors by mean absolute SHAP value](man/figures/top_shap_features.png)
+
+Gene-expression features collectively account for approximately 70.8% of total absolute SHAP contribution, followed by clinical features (20.8%) and engineered features (6.3%). These values describe model behaviour and do not establish biological causality.
+
+## Reproducibility
+
+The model was trained with R 4.5.1 and random seed 215. The original dependency versions are bundled below.
+
+```{r package-versions}
+versions <- utils::read.csv(
+  system.file("extdata", "package_versions.csv", package = "METABRICsurvival")
+)
+knitr::kable(versions, row.names = FALSE)
+```
+
+Model metadata, including calibration metrics, SHAP validation and feature-group contributions, can be inspected with `metabric_model_metadata()`.
+
+## Limitations and responsible use
+
+- The model has not been validated on an external patient cohort.
+- The independent test sensitivity is limited, and the classifier should not be treated as a clinical decision rule.
+- The dataset and derived predictions may reflect cohort-specific biases.
+- SHAP associations explain model output but do not demonstrate causal mechanisms.
+- The intended use is education and research only.
+
+## Author and licence
+
+Zhaoquan Zhang — zhaoquan.zhang24@student.xjtlu.edu.cn
+
+MIT © 2026 Zhaoquan Zhang

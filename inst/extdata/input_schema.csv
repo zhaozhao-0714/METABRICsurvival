@@ -1,0 +1,681 @@
+Feature,Feature_type,Data_type,Required_column,Missing_value_allowed,Accepted_values
+age_at_diagnosis,Numerical clinical,Numeric,TRUE,TRUE,Numeric
+cellularity,Categorical clinical or molecular,Character,TRUE,TRUE,High; Low; Moderate
+pam50_claudin_low_subtype,Categorical clinical or molecular,Character,TRUE,TRUE,Basal; claudin-low; Her2; LumA; LumB; NC; Normal
+er_status,Categorical clinical or molecular,Character,TRUE,TRUE,Negative; Positive
+neoplasm_histologic_grade,Categorical clinical or molecular,Character,TRUE,TRUE,1; 2; 3
+her2_status_measured_by_snp6,Categorical clinical or molecular,Character,TRUE,TRUE,GAIN; LOSS; NEUTRAL
+her2_status,Categorical clinical or molecular,Character,TRUE,TRUE,Negative; Positive
+tumor_other_histologic_subtype,Categorical clinical or molecular,Character,TRUE,TRUE,Ductal/NST; Lobular; Medullary; Metaplastic; Mixed; Mucinous; Other; Tubular/ cribriform
+inferred_menopausal_state,Categorical clinical or molecular,Character,TRUE,TRUE,Post; Pre
+integrative_cluster,Categorical clinical or molecular,Character,TRUE,TRUE,1; 10; 2; 3; 4ER-; 4ER+; 5; 6; 7; 8; 9
+primary_tumor_laterality,Categorical clinical or molecular,Character,TRUE,TRUE,Left; Right
+lymph_nodes_examined_positive,Numerical clinical,Numeric,TRUE,TRUE,Numeric
+mutation_count,Numerical clinical,Numeric,TRUE,TRUE,Numeric
+nottingham_prognostic_index,Numerical clinical,Numeric,TRUE,TRUE,Numeric
+pr_status,Categorical clinical or molecular,Character,TRUE,TRUE,Negative; Positive
+x3_gene_classifier_subtype,Categorical clinical or molecular,Character,TRUE,TRUE,ER-/HER2-; ER+/HER2- High Prolif; ER+/HER2- Low Prolif; HER2+
+tumor_size,Numerical clinical,Numeric,TRUE,TRUE,Numeric
+tumor_stage,Categorical clinical or molecular,Character,TRUE,TRUE,0; 1; 2; 3; 4
+brca1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+brca2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+palb2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+pten,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+tp53,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+atm,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cdh1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+chek2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+nbn,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+nf1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+stk11,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+bard1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mlh1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+msh2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+msh6,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+pms2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+epcam,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rad51c,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rad51d,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rad50,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rb1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rbl1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rbl2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ccna1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ccnb1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cdk1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ccne1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cdk2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cdc25a,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ccnd1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cdk4,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cdk6,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ccnd2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cdkn2a,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cdkn2b,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+myc,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cdkn1a,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cdkn1b,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+e2f1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+e2f2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+e2f3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+e2f4,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+e2f5,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+e2f6,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+e2f7,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+e2f8,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+src,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+jak1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+jak2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+stat1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+stat2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+stat3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+stat5a,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+stat5b,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mdm2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+tp53bp1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+adam10,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+adam17,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+aph1a,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+aph1b,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+arrdc1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cir1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ctbp1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ctbp2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cul1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+dll1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+dll3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+dll4,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+dtx1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+dtx2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+dtx3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+dtx4,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ep300,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+fbxw7,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hdac1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hdac2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hes1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hes5,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+heyl,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+itch,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+jag1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+jag2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+kdm5a,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+lfng,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+maml1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+maml2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+maml3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ncor2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ncstn,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+notch1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+notch2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+notch3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+nrarp,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+numb,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+numbl,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+psen1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+psen2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+psenen,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rbpj,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rbpjl,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rfng,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+snw1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+spen,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hes2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hes4,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hes7,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hey1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hey2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+acvr1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+acvr1b,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+acvr1c,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+acvr2a,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+acvr2b,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+acvrl1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+akt1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+akt1s1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+akt2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+apaf1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+arl11,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+atr,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+aurka,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+bad,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+bcl2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+bcl2l1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+bmp10,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+bmp15,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+bmp2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+bmp3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+bmp4,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+bmp5,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+bmp6,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+bmp7,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+bmpr1a,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+bmpr1b,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+bmpr2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+braf,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+casp10,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+casp3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+casp6,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+casp7,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+casp8,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+casp9,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+chek1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+csf1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+csf1r,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cxcl8,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cxcr1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cxcr2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+dab2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+diras3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+dlec1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+dph1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+egfr,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+eif4e,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+eif4ebp1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+eif5a2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+erbb2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+erbb3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+erbb4,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+fas,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+fgf1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+fgfr1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+folr1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+folr2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+folr3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+foxo1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+foxo3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+gdf11,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+gdf2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+gsk3b,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hif1a,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hla_g,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hras,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+igf1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+igf1r,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+inha,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+inhba,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+inhbc,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+itgav,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+itgb3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+izumo1r,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+kdr,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+kit,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+kras,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+map2k1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+map2k2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+map2k3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+map2k4,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+map2k5,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+map3k1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+map3k3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+map3k4,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+map3k5,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mapk1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mapk12,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mapk14,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mapk3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mapk4,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mapk6,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mapk7,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mapk8,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mapk9,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mdc1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mlst8,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp10,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp11,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp12,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp13,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp14,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp15,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp16,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp17,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp19,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp21,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp23b,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp24,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp25,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp26,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp27,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp28,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp7,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mmp9,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mtor,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+nfkb1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+nfkb2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+opcml,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+pdgfa,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+pdgfb,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+pdgfra,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+pdgfrb,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+pdpk1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+peg3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+pik3ca,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+pik3r1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+pik3r2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+plagl1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ptk2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rab25,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rad51,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+raf1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rassf1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rheb,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rictor,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rps6,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rps6ka1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rps6ka2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rps6kb1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rps6kb2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rptor,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+slc19a1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+smad1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+smad2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+smad3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+smad4,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+smad5,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+smad6,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+smad7,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+smad9,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+sptbn1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+terc,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+tert,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+tgfb1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+tgfb2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+tgfb3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+tgfbr1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+tgfbr2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+tgfbr3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+tsc1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+tsc2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+vegfa,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+vegfb,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+wfdc2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+wwox,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+zfyve9,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+arid1a,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+arid1b,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cbfb,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+gata3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+kmt2c,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+kmt2d,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+myh9,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ncor1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+pde4dip,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ptprd,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ros1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+runx1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+tbx3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+abcb1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+abcb11,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+abcc1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+abcc10,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+bbc3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+bmf,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cyp2c8,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cyp3a4,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+fgf2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+fn1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+map2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+map4,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mapt,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+nr1i2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+slco1b3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+tubb1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+tubb4a,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+tubb4b,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+twist1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+adgra2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+afdn,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+aff2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+agmo,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+agtr2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ahnak,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ahnak2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+akap9,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+alk,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+apc,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+arid2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+arid5b,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+asxl1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+asxl2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+bap1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+bcas3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+birc6,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cacna2d3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ccnd3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+chd1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+clk3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+clrn2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+col12a1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+col22a1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+col6a3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ctcf,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ctnna1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ctnna3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+dnah11,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+dnah2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+dnah5,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+dtwd2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+fam20c,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+fanca,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+fancd2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+flt3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+foxp1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+frmd3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+gh1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+gldc,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+gpr32,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+gps2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hdac9,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+herc2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hist1h2bc,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+kdm3a,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+kdm6a,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+klrg1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+l1cam,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+lama2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+lamb3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+large1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ldlrap1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+lifr,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+lipi,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+magea8,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+map3k10,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+map3k13,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+men1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mtap,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+muc16,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+myo1a,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+myo3a,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ncoa3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+nek1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+nf2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+npnt,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+nr2f1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+nr3c1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+nras,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+nrg3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+nt5e,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+or6a2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+palld,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+pbrm1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ppp2cb,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ppp2r2a,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+prkacg,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+prkce,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+prkcq,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+prkcz,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+prkg1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+prps2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+prr16,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ptpn22,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ptprm,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rasgef1b,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rpgr,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ryr2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+sbno1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+setd1a,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+setd2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+setdb1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+sf3b1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+sgcd,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+shank2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+siah1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+sik1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+sik2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+smarcb1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+smarcc1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+smarcc2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+smarcd1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+spaca1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+stab2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+stmn2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+syne1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+taf1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+taf4b,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+tbl1xr1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+tg,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+thada,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+thsd7a,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ttyh1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ubr5,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ush2a,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+usp9x,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+utrn,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+zfp36l1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ackr3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+akr1c1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+akr1c2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+akr1c3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+akr1c4,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+akt3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ar,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+bche,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cdk8,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cdkn2c,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cyb5a,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cyp11a1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cyp11b2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cyp17a1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cyp19a1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cyp21a2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cyp3a43,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cyp3a5,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+cyp3a7,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ddc,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hes6,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hsd17b1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hsd17b10,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hsd17b11,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hsd17b12,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hsd17b13,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hsd17b14,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hsd17b2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hsd17b3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hsd17b4,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hsd17b6,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hsd17b7,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hsd17b8,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hsd3b1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hsd3b2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+hsd3b7,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+mecom,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+met,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ncoa2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+nrip1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+pik3r3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+prkci,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+prkd1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ran,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+rdh5,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+sdc4,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+serpini1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+shbg,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+slc29a1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+sox9,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+spry2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+srd5a1,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+srd5a2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+srd5a3,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+st7,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+star,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+tnk2,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+tulp4,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ugt2b15,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ugt2b17,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+ugt2b7,Gene expression,Numeric,TRUE,FALSE,Numeric value on compatible METABRIC expression scale
+pik3ca_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+tp53_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+muc16_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ahnak2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+kmt2c_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+syne1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+gata3_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+map3k1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ahnak_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+dnah11_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+cdh1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+dnah2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+kmt2d_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ush2a_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ryr2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+dnah5_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+herc2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+pde4dip_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+akap9_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+tg_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+birc6_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+utrn_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+tbx3_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+col6a3_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+arid1a_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+lama2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+notch1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+cbfb_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ncor2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+col12a1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+col22a1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+pten_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+akt1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+atr_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+thada_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ncor1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+stab2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+myh9_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+runx1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+nf1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+map2k4_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ros1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+lamb3_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+arid1b_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+erbb2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+sf3b1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+shank2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ep300_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ptprd_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+usp9x_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+setd2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+setd1a_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+thsd7a_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+afdn_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+erbb3_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+rb1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+myo1a_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+alk_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+fanca_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+adgra2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ubr5_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+pik3r1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+myo3a_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+asxl2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+apc_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ctcf_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+asxl1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+fancd2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+taf1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+kdm6a_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ctnna3_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+brca1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ptprm_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+foxo3_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+usp28_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+gldc_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+brca2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+cacna2d3_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+arid2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+aff2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+lifr_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+sbno1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+kdm3a_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ncoa3_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+bap1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+l1cam_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+pbrm1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+chd1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+jak1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+setdb1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+fam20c_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+arid5b_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+egfr_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+map3k10_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+smarcc2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+erbb4_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+npnt_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+nek1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+agmo_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+zfp36l1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+smad4_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+sik1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+casp8_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+prkcq_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+smarcc1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+palld_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+dcaf4l2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+bcas3_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+cdkn1b_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+gps2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+men1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+stk11_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+sik2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ptpn22_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+brip1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+flt3_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+nrg3_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+fbxw7_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ttyh1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+taf4b_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+or6a2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+map3k13_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+hdac9_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+prkacg_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+rpgr_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+large1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+foxp1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+clk3_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+prkcz_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+lipi_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ppp2r2a_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+prkce_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+gh1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+gpr32_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+kras_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+nf2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+chek2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ldlrap1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+clrn2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+acvrl1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+agtr2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+cdkn2a_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ctnna1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+magea8_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+prr16_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+dtwd2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+akt2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+braf_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+foxo1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+nt5e_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ccnd3_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+nr3c1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+prkg1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+tbl1xr1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+frmd3_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+smad2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+sgcd_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+spaca1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+rasgef1b_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+hist1h2bc_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+nr2f1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+klrg1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+mbl2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+mtap_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ppp2cb_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+smarcd1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+nras_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+ndfip1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+hras_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+prps2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+smarcb1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+stmn2_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
+siah1_mut,Gene mutation,Binary or mutation annotation,TRUE,FALSE,"0, 1, or original METABRIC mutation annotation"
